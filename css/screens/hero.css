@@ -1,0 +1,38 @@
+#hero {
+    background: #003EC733;
+    background: linear-gradient (45deg, #003EC733, #2E303A);
+
+}
+
+.hero__content {
+    padding: 116px 320px;
+    text-align: center;
+}
+
+.hero__title {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: -0.48px;
+}
+
+.hero__desc {
+    color: #FFFFFFE5;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    margin-top: 16px;
+    margin-bottom: 32px;
+}
+
+.hero__btn{
+    background-color: #003EC7;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 8px;
+}

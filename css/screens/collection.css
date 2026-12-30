@@ -1,0 +1,143 @@
+#collection {
+    background-color: #2E303A;
+}
+
+.collection__content {
+    padding: 80px 0;
+    flex-direction: column;
+    gap: 48px;
+    display: flex;
+}
+
+.collection__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.collection__top__subtitle {
+    color: #B7C4FF;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 16px;
+    letter-spacing: 1.1px;
+}
+
+.collection__top__title {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: -0.48px;
+}
+
+.collection__top__right {
+    color: #B7C4FF;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+}
+
+.collection__wrapper {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(3, 1fr);    
+    align-items: center;
+}
+
+.collection__card {
+    position: relative;
+    width: 388px;
+    background-color: #E1E1EF0D;
+    border: 1px solid #73768833;
+    border-radius: 12px;
+}
+
+.collection__card__img {
+    width: 100%;
+    height: 387px;
+    border-radius: 12px 12px 0 0;
+}
+
+.collection__card__category {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 4px 12px;
+    background-color: #2E303ACC;
+    border-radius: 99px;
+    border: 1px solid #FFFFFF1A;
+    color: #B7C4FF;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 16px;
+    letter-spacing: 0.55px;
+}
+
+.collection__card:nth-child(2) .collection__card__category{
+    background-color: #BF30034D;
+    border: 1px solid#95220033;
+    color: #FFDBD2;
+}
+.collection__card__bottom {
+    padding: 20px;
+    flex-direction: column;
+    gap: 0.01px;
+}
+
+.collection__card__bottom1 {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: 12px;
+}
+
+.collection__card__title {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+    letter-spacing: -0.18px;
+}
+
+.collection__card__desc {
+    color: #C3C5D9;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+}
+
+.collection__card__bottom2 {
+    border-top: 1px solid #73768833;
+    padding-top: 16px;
+    justify-content: space-between;
+    display: flex;
+}
+
+.collection__card__old-price {
+    color: #737688;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    text-decoration: line-through;
+}
+
+.collection__card__new-price {
+    color: #B7C4FF;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: -0.48px;
+}
+
+.collection__card__bottom__btn {
+    background-color: #003EC7;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    gap: 8px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+}
